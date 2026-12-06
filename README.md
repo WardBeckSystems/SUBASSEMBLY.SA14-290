@@ -12,9 +12,9 @@ Ward-Beck Systems sub-assembly SA14-290. A circuit-board assembly used inside mo
 
 ## Boards
 
-- `14-290`
-- `14-290A`
-- `14-290A - AP94005`
+- [14-290](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-290/)
+- [14-290A](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-290A/)
+- [14-290A - AP94005](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-290A%20-%20AP94005/)
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
